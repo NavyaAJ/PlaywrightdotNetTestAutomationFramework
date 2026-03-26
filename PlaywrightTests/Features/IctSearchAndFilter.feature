@@ -14,7 +14,6 @@ Feature: ICT Search and Filter
         And the results should be sorted by <sortOption>
         When I filter the content type by <filterOption>
         Then each <filterOption> should display a link starting with WTW website base URL and <locale>
-
         Examples:
             | region                 | location      | language | searchTerm | locale | sortOption | filterOption  |
             | Americas               | United States | English  | IFRS 17    | en-us  | Date       | Article       |
