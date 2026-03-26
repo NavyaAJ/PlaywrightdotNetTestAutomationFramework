@@ -3,7 +3,7 @@ using System.Diagnostics;
 using Microsoft.Playwright;
 
 
-namespace Wtw.Ict.PlaywrightTests.Pages;
+namespace PlaywrightTests.Pages;
 
 public class SearchResultsPage : BasePage
 {

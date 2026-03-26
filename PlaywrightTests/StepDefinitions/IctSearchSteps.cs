@@ -1,7 +1,7 @@
 using Reqnroll;
-using Wtw.Ict.PlaywrightTests.Pages;
+using PlaywrightTests.Pages;
 
-namespace Wtw.Ict.PlaywrightTests.StepDefinitions;
+namespace PlaywrightTests.StepDefinitions;
 
 [Binding]
 

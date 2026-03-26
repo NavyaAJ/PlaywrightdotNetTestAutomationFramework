@@ -3,7 +3,7 @@ using AventStack.ExtentReports.Reporter;
 using Microsoft.Playwright;
 using Reqnroll;
 
-namespace Wtw.Ict.PlaywrightTests.Hooks;
+namespace PlaywrightTests.Hooks;
 
 [Binding]
 public class Hooks
